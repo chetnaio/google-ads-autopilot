@@ -1,0 +1,16 @@
+{
+  "name": "google-ads-skills",
+  "version": "0.4.0",
+  "description": "Google Ads Skills by Chetna Sharma: Audit, mine search terms, diagnose CPA and build campaigns that can learn.",
+  "author": {
+    "name": "Chetna Sharma"
+  },
+  "homepage": "https://github.com/pengirlchetna/google-ads-skills",
+  "keywords": [
+    "marketing",
+    "agent-skills",
+    "runable",
+    "google",
+    "ads"
+  ]
+}
