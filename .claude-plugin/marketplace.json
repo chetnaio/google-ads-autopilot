@@ -1,15 +1,15 @@
 {
-  "name": "google-ads-skills",
+  "name": "google-ads-autopilot",
   "owner": {
     "name": "Chetna Sharma"
   },
-  "description": "Google Ads Skills by Chetna Sharma: Audit, mine search terms, diagnose CPA and build campaigns that can learn.",
+  "description": "Google Ads Autopilot by Chetna Sharma: Audit, mine search terms, diagnose CPA and build campaigns that can learn.",
   "plugins": [
     {
-      "name": "google-ads-skills",
+      "name": "google-ads-autopilot",
       "source": "./",
-      "description": "Google Ads Skills by Chetna Sharma: Audit, mine search terms, diagnose CPA and build campaigns that can learn.",
-      "version": "0.5.2",
+      "description": "Google Ads Autopilot by Chetna Sharma: Audit, mine search terms, diagnose CPA and build campaigns that can learn.",
+      "version": "0.5.3",
       "keywords": [
         "marketing",
         "agent-skills",
