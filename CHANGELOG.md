@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.5.4 (2026-12-17)
+
+- `google-ads-audit` checks Demand Gen spend by channel and cuts the ones with no conversions via channel controls or channel prioritization.
+
 ## 0.5.3 (2026-12-14)
 
 - Renamed from google-ads-skills to google-ads-autopilot. Old links and install commands redirect.
