@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.5.5 (2026-12-18)
+
+- `google-ads-audit` checks the Search insights report for spend where AI Max or PMax rewrote the headline or swapped the landing page and nothing converted.
+
 ## 0.5.4 (2026-12-17)
 
 - `google-ads-audit` checks Demand Gen spend by channel and cuts the ones with no conversions via channel controls or channel prioritization.
