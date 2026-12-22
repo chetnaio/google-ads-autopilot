@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.5.6 (2026-12-22)
+
+- Ground rules: check Pennsylvania’s AI-ad disclosure rule before shipping synthetic creative.
+
 ## 0.5.5 (2026-12-18)
 
 - `google-ads-audit` checks the Search insights report for spend where AI Max or PMax rewrote the headline or swapped the landing page and nothing converted.
